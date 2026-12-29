@@ -11,7 +11,8 @@ of how it works.
 This is the third part of a series:
 [Supervised Learning](https://github.com/Eahiya/supervised-learning) ·
 [Unsupervised Learning](https://github.com/Eahiya/unsupervised-learning) ·
-**Reinforcement Learning**
+**Reinforcement Learning** ·
+[Deep Learning](https://github.com/Eahiya/deep-learning)
 
 ## Contents
 
