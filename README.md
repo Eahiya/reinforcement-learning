@@ -14,7 +14,8 @@ This is the third part of a series:
 **Reinforcement Learning** ·
 [Deep Learning](https://github.com/Eahiya/deep-learning) ·
 [Natural Language Processing](https://github.com/Eahiya/naturallanguage-processing) ·
-[Computer Vision](https://github.com/Eahiya/computer-vision)
+[Computer Vision](https://github.com/Eahiya/computer-vision) ·
+[Recommender Systems](https://github.com/Eahiya/recommender-systems)
 
 ## Contents
 
